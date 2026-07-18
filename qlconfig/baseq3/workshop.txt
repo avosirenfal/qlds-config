@@ -1,0 +1,10 @@
+# specify 1 workshop item id per line, ex:
+# 494372396
+# 441344649
+572015381 # de_dust and de_dust2
+1229285077 # Unofficial Map Pack 1 (ump1ctf)
+3692450924 # Team Arena Missing Maps
+867158173 # Instagib modes
+539421606 # Quake Live Extras pack
+3441307181 # Quake Arena Arcade
+3637509788 # Vanilla Nights

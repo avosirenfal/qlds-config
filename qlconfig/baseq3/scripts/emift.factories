@@ -1,0 +1,19 @@
+[
+  {
+    "id": "emift",
+    "title": "Instagib Freeze Tag",
+    "author": "Ember",
+    "description": "",
+    "basegt": "ft",
+    "cvars": {
+      "g_instagib": "1",
+      "g_startingWeapons": "65",
+      "g_loadout": "0",
+      "g_infiniteAmmo": "1",
+      "g_railJump": "450",
+      "g_friendlyfire": "1",
+      "g_knockback": "2500",
+      "g_warmupDamage": "1"
+    }
+  }
+]
